@@ -1,4 +1,4 @@
-# Gujarat Prahari AI
+# SentinelEdge AI
 
 ### Edge-first intelligent CCTV analytics for human-verified public safety
 
@@ -280,4 +280,4 @@ sentinel-gujarat/
 
 ---
 
-Built for the **Gujarat Police Innovation Challenge 2026 — Sentinel Gujarat**.
+
